@@ -1,2 +1,7 @@
-﻿// For more information see https://aka.ms/fsharp-console-apps
-printfn "Hello from F#"
+﻿[<EntryPoint>]
+let main argv = 
+    let name = 
+        if argv.Length > 0 then argv.[0]
+        else "Аноним"
+    printf "Привет, %s! Добро пожаловать в F#!" name 
+    0
